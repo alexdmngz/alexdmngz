@@ -8,7 +8,7 @@
 <p align="center">
   <a href="#projects">Projects</a> ·
   <a href="#toolkit">Toolkit</a> ·
-  <a href="https://www.linkedin.com/in/alejandro-domínguez-lópez">LinkedIn</a> ·
+  <a href="https://www.linkedin.com/in/alejandrodominguezlopez">LinkedIn</a> ·
   <a href="mailto:alejandro.dominguez.business@gmail.com">Email</a>
 </p>
 
