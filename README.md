@@ -18,7 +18,7 @@
 
 I'm studying **Economics, Mathematics and Data Science at Universidad Complutense de Madrid**. My interests are increasingly centred on AI, particularly **language models, information retrieval and the mathematics behind them**.
 
-My recent work includes a retrieval benchmark and **Alego**, a legal-tech project we're developing. I also enjoy financial algorithms, which I'm exploring through a portfolio optimizer that's still in development.
+My recent work includes a **retrieval benchmark** and a **portfolio optimizer** tested on six decades of market data.
 
 ## Projects
 
@@ -41,34 +41,27 @@ We compared **BM25, dense and hybrid retrieval** with a Gemini baseline on **70 
 
 ### [Portfolio Optimizer](https://github.com/alexdmngz/portfolio-optimizer)
 
-*Financial algorithms · In development*
+*Financial algorithms · Optimization · Backtesting*
 
-I'm building a Python application to explore how portfolio allocation affects risk and return. It compares current holdings with equal weights, the lowest sampled volatility and the highest sampled Sharpe ratio.
+Does optimizing a portfolio beat splitting the money equally, once you test on later data and pay trading costs? I built the optimizer in Python and tested it on **10 US industry portfolios from 1965 to 2026**.
 
-- **Inputs:** CSV or Excel holdings, with historical prices fetched through yfinance.
-- **Analysis:** 10,000 random allocations by default, evaluated with vectorised NumPy.
-- **Workflow:** a Streamlit interface, command-line tools and an offline demo, with exports for allocations, metrics and charts.
+> **It lowered risk, but did not clearly improve the return earned for that risk.**  
+> Minimum volatility had 22% less volatility than equal weights, with a Sharpe ratio of 0.48 against 0.49.
 
-> The comparison uses historical data from the same sample. Out-of-sample backtesting is not yet implemented.
+- **Optimization:** minimum volatility and maximum Sharpe portfolios solved with SciPy, plus a minimum volatility version with Ledoit–Wolf shrinkage.
+- **Validation:** walk-forward testing with trading costs, and block bootstrap intervals to judge whether differences are clear.
+- **Application:** a Streamlit interface and command-line tools that read CSV or Excel holdings, with an offline demo on synthetic data.
 
 <details>
-<summary><strong>Preview the offline demo</strong></summary>
+<summary><strong>See the results</strong></summary>
 
-![Portfolio comparison showing sampled risk and return alongside allocation weights](assets/portfolio-demo.png)
+![Growth and volatility of each strategy against equal weights](assets/portfolio-results.png)
 
-*Illustrative output using synthetic prices and holdings.*
+*Study and learning project, not investment advice. Industry returns from the Kenneth R. French Data Library.*
 
 </details>
 
 **[Explore the code](https://github.com/alexdmngz/portfolio-optimizer)** · [Read the methodology](https://github.com/alexdmngz/portfolio-optimizer/blob/main/docs/methodology.md)
-
----
-
-### Alego
-
-*Legal tech · In development*
-
-We're developing a legal-tech project to help analyse and organise legal documents for case preparation. I'm working on the underlying algorithm, with professional review built into the process.
 
 ## Toolkit
 
