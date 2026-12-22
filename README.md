@@ -86,4 +86,4 @@ My mathematical interests centre on **probability, statistical inference, linear
 
 I'm currently looking for **internship opportunities in AI and data science**.
 
-[Email me](mailto:alejandro.dominguez.business@gmail.com) · [Find me on LinkedIn](https://www.linkedin.com/in/alejandro-domínguez-lópez)
+[Email me](mailto:alejandro.dominguez.business@gmail.com) · [Find me on LinkedIn](https://www.linkedin.com/in/alejandrodominguezlopez)
