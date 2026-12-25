@@ -43,25 +43,27 @@ We compared **BM25, dense and hybrid retrieval** with a Gemini baseline on **70 
 
 *Financial algorithms · Optimization · Backtesting*
 
-Does optimizing a portfolio beat splitting the money equally, once you test on later data and pay trading costs? I built the optimizer in Python and tested it on **10 US industry portfolios from 1965 to 2026**.
+How do you split money between several investments with the least risk? This Python program calculates it, and checks the answer with **61 years of data from 10 US industries**.
 
-> **It lowered risk, but did not clearly improve the return earned for that risk.**  
-> Minimum volatility had 22% less volatility than equal weights, with a Sharpe ratio of 0.48 against 0.49.
+> **It lowered risk, but it also earned less.**  
+> 22% less volatility than equal parts, with 9.9% growth a year against 11.3%. For each unit of risk, both earned practically the same.
 
-- **Optimization:** minimum volatility and maximum Sharpe portfolios solved with SciPy, plus a minimum volatility version with Ledoit–Wolf shrinkage.
-- **Validation:** walk-forward testing with trading costs, and block bootstrap intervals to judge whether differences are clear.
-- **Application:** a Streamlit interface and command-line tools that read CSV or Excel holdings, with an offline demo on synthetic data.
+- **Optimization:** the minimum volatility portfolio of Markowitz, solved with SciPy.
+- **Validation:** the decision is repeated every month from 1965 to 2026, using only earlier data and paying trading costs.
+- **Limits, also measured:** the reduction in risk went from 29% in 1965–1979 to 13% since 2013.
 
 <details>
 <summary><strong>See the results</strong></summary>
 
-![Growth and volatility of each strategy against equal weights](assets/portfolio-results.png)
+![Volatility of the formula and of equal parts, from 1966 to 2026](assets/portfolio-risk.png)
+
+![Value of one dollar invested in 1965 with the formula and with equal parts](assets/portfolio-growth.png)
 
 *Study and learning project, not investment advice. Industry returns from the Kenneth R. French Data Library.*
 
 </details>
 
-**[Explore the code](https://github.com/alexdmngz/portfolio-optimizer)** · [Read the methodology](https://github.com/alexdmngz/portfolio-optimizer/blob/main/docs/methodology.md)
+**[Explore the code](https://github.com/alexdmngz/portfolio-optimizer)** · [See how it works](https://github.com/alexdmngz/portfolio-optimizer#how-it-works)
 
 ## Toolkit
 
